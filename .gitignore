@@ -1,0 +1,17 @@
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Environnements virtuels et secrets locaux
+.venv/
+venv/
+.env
+
+# Base SQLite locale
+*.db
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
