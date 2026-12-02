@@ -1,0 +1,2 @@
+# Aucune dépendance externe requise : uniquement la bibliothèque standard Python 3.10+
+# (http.server, urllib.request, json, sqlite3, os, unittest)
