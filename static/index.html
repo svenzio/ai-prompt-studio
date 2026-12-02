@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Prompt Studio — Prototype Python & JavaScript</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>AI Prompt Studio</h1>
+        <p class="subtitle">Prototype d'intégration IA générative · Backend Python + Interface JavaScript</p>
+      </div>
+      <span id="mode-badge" class="badge">Chargement...</span>
+    </header>
+
+    <section class="card">
+      <label for="template-select">Cas d'usage (template de prompt)</label>
+      <select id="template-select"></select>
+      <p id="template-desc" class="hint"></p>
+
+      <label for="input-text">Texte métier à traiter</label>
+      <textarea
+        id="input-text"
+        rows="5"
+        placeholder="Ex : Réunion QSI : objectif automatiser les tests de non-régression avant fin T2. Prévoir une doc utilisateur et valider la sécurité des données."
+      ></textarea>
+
+      <div class="actions">
+        <button id="run-btn" type="button">Générer la réponse</button>
+        <button id="copy-btn" type="button" class="secondary" disabled>Copier le résultat</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Prompt envoyé</h2>
+        <pre id="prompt-preview" class="output">En attente d'exécution...</pre>
+      </article>
+      <article class="card">
+        <h2>Résultat généré</h2>
+        <pre id="result-output" class="output">En attente d'exécution...</pre>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Historique récent (SQLite)</h2>
+      <ul id="history-list" class="history"></ul>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
